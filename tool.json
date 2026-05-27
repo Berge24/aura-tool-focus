@@ -1,0 +1,12 @@
+{
+  "tool_id": "focus",
+  "title": "Focus Timer",
+  "subtitle": "Pomodoro AI-aware: ricorda su cosa hai lavorato",
+  "icon": "🎯",
+  "keywords": ["focus", "pomodoro", "timer", "concentrazione", "sessione focus", "studio", "concentrati"],
+  "verb": "apri",
+  "version": "1.0.0",
+  "author": "AURA Team",
+  "description": "Timer Pomodoro integrato con AURA. Avvia sessioni di lavoro focalizzato (25/5/15 min o custom), tracciamento automatico delle sessioni completate, statistiche giornaliere, notifica desktop a fine timer. Tutte le sessioni vengono salvate localmente in ~/.aura/focus_sessions.json — puoi chiedere ad AURA 'cosa ho fatto oggi?' e te lo racconta.",
+  "aura_compatible": ">=0.13"
+}
